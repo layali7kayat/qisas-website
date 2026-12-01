@@ -1,0 +1,8 @@
+[functions]
+  directory = "netlify/functions"
+
+[[redirects]]
+  from = "/story/*"
+  to = "/.netlify/functions/story?id=:splat"
+  status = 200
+  force = true
